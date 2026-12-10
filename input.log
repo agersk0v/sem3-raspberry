@@ -9,3 +9,125 @@ Area: DK2
 Response: 200
 Waiting for joystick press...
 Waiting for joystick press...
+13:24:28 - Joystick pressed
+Request failed: 500 Server Error: Internal Server Error for url: http://localhost:5219/api/Start?area=DK2
+13:37:33 - Joystick pressed
+Request failed: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+13:47:02 - Joystick pressed
+Request failed: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+13:47:57 - Joystick pressed
+Request failed: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+13:48:24 - Joystick pressed
+Request failed: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+13:52:15 - Joystick pressed
+Request failed: 500 Server Error: Internal Server Error for url: http://localhost:5219/api/Start?area=DK2
+13:56:26 - Joystick pressed
+Request failed: HTTPConnectionPool(host='localhost', port=5219): Read timed out. (read timeout=10)
+13:56:40 - Joystick pressed
+Request failed: HTTPConnectionPool(host='localhost', port=5219): Read timed out. (read timeout=10)
+13:56:50 - Joystick pressed
+Request failed: HTTPConnectionPool(host='localhost', port=5219): Read timed out. (read timeout=10)
+13:57:00 - Joystick pressed
+Request failed: 500 Server Error: Internal Server Error for url: http://localhost:5219/api/Start?area=DK2
+14:01:44 - Joystick pressed
+Request failed: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+14:02:56 - Joystick pressed
+Request failed: HTTPConnectionPool(host='localhost', port=5219): Read timed out. (read timeout=10)
+14:03:44 - Joystick pressed
+Request failed: HTTPConnectionPool(host='localhost', port=5219): Read timed out. (read timeout=10)
+14:05:10 - Joystick pressed
+Request failed: HTTPConnectionPool(host='localhost', port=5219): Read timed out. (read timeout=10)
+Waiting for joystick press...
+11:11:59 - Joystick pressed
+Date: 2026-12-10T11:11:59.015370
+Area: DK2
+Response: 200
+Body: {"id":1,"dailyAverage":1453.9166666666666666666666667,"currentPrice":1598,"difference":144.0833333333333333333333333,"date":"2026-12-10T11:11:59.01537"}
+Waiting for joystick press...
+11:21:22 - Joystick pressed
+Date: 2026-12-10T11:21:22.021534
+Area: DK2
+Response: 500
+Body: 
+Request failed: 500 Server Error: Internal Server Error for url: https://sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net/api/Start?area=DK2
+11:21:51 - Joystick pressed
+Date: 2026-12-10T11:21:51.307877
+Area: DK2
+Response: 500
+Body: 
+Request failed: 500 Server Error: Internal Server Error for url: https://sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net/api/Start?area=DK2
+Waiting for joystick press...
+11:51:26 - Joystick pressed
+Date: 2026-12-10T11:51:26.721286
+Area: DK2
+Response: 200
+Body: {"id":1,"dailyAverage":1453.9166666666666666666666667,"currentPrice":1613,"difference":159.0833333333333333333333333,"date":"2026-12-10T11:51:26.721286"}
+Waiting for joystick press...
+11:57:55 - Joystick pressed
+Request failed: HTTPSConnectionPool(host='sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net', port=443): Max retries exceeded with url: /api/Auth/login (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0xf50d3030>: Failed to resolve 'sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net' ([Errno -3] Temporary failure in name resolution)"))
+11:59:56 - Joystick pressed
+Request failed: HTTPSConnectionPool(host='sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net', port=443): Max retries exceeded with url: /api/Auth/login (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0xf50d5190>: Failed to resolve 'sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net' ([Errno -3] Temporary failure in name resolution)"))
+12:00:33 - Joystick pressed
+Request failed: HTTPSConnectionPool(host='sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net', port=443): Max retries exceeded with url: /api/Auth/login (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0xf50d52f0>: Failed to resolve 'sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net' ([Errno -3] Temporary failure in name resolution)"))
+12:00:54 - Joystick pressed
+Request failed: HTTPSConnectionPool(host='sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net', port=443): Max retries exceeded with url: /api/Auth/login (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0xf50d5450>: Failed to resolve 'sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net' ([Errno -3] Temporary failure in name resolution)"))
+12:02:39 - Joystick pressed
+Request failed: 500 Server Error: Internal Server Error for url: https://sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net/api/Auth/login
+Waiting for joystick press...
+12:33:56 - Joystick pressed
+Request failed: HTTPSConnectionPool(host='sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net', port=443): Max retries exceeded with url: /api/Auth/login (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0xf5383030>: Failed to resolve 'sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net' ([Errno -3] Temporary failure in name resolution)"))
+12:35:26 - Joystick pressed
+Request failed: HTTPSConnectionPool(host='sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net', port=443): Max retries exceeded with url: /api/Auth/login (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0xf5385190>: Failed to resolve 'sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net' ([Errno -3] Temporary failure in name resolution)"))
+12:38:34 - Joystick pressed
+Request failed: HTTPSConnectionPool(host='sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net', port=443): Max retries exceeded with url: /api/Auth/login (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0xf53852f0>: Failed to resolve 'sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net' ([Errno -3] Temporary failure in name resolution)"))
+12:42:49 - Joystick pressed
+Request failed: HTTPSConnectionPool(host='sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net', port=443): Max retries exceeded with url: /api/Auth/login (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0xf5385450>: Failed to resolve 'sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net' ([Errno -3] Temporary failure in name resolution)"))
+12:43:48 - Joystick pressed
+Request failed: HTTPSConnectionPool(host='sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net', port=443): Max retries exceeded with url: /api/Auth/login (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0xf53855b0>: Failed to resolve 'sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net' ([Errno -3] Temporary failure in name resolution)"))
+12:43:59 - Joystick pressed
+Date: 2026-12-10T12:43:59.587923
+Area: DK1
+Response: 200
+Body: {"id":1,"dailyAverage":1372.0729166666666666666666667,"currentPrice":1488,"difference":115.9270833333333333333333333,"date":"2026-12-10T12:43:59.587923"}
+nohup: ignoring input
+Waiting for joystick press...
+12:46:28 - Joystick pressed
+Date: 2026-12-10T12:46:28.338379
+Area: DK1
+Response: 200
+Body: {"id":3,"dailyAverage":1372.0729166666666666666666667,"currentPrice":1475,"difference":102.9270833333333333333333333,"date":"2026-12-10T12:46:28.338379"}
+Waiting for joystick press...
+12:48:09 - Joystick pressed
+Request failed: HTTPSConnectionPool(host='sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net', port=443): Max retries exceeded with url: /api/Auth/login (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0xf5064030>: Failed to resolve 'sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net' ([Errno -3] Temporary failure in name resolution)"))
+12:48:34 - Joystick pressed
+Request failed: HTTPSConnectionPool(host='sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net', port=443): Max retries exceeded with url: /api/Auth/login (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0xf5066190>: Failed to resolve 'sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net' ([Errno -3] Temporary failure in name resolution)"))
+nohup: ignoring input
+Waiting for joystick press...
+12:50:05 - Joystick pressed
+Date: 2026-12-10T12:50:05.700935
+Area: DK1
+Response: 200
+Body: {"id":4,"dailyAverage":1372.0729166666666666666666667,"currentPrice":1475,"difference":102.9270833333333333333333333,"date":"2026-12-10T12:50:05.700935"}
+Waiting for joystick press...
+                                                                                                                                                                                                                                                                                                                                                                                                                                Waiting for joystick press...
+13:01:40 - Joystick pressed
+Date: 2026-12-10T13:01:40.127041
+Area: DK1
+Response: 200
+Body: {"id":5,"dailyAverage":1372.0729166666666666666666667,"currentPrice":1490,"difference":117.9270833333333333333333333,"date":"2026-12-10T13:01:40.127041"}
+Waiting for joystick press...
+13:08:38 - Joystick pressed
+Date: 2026-12-10T13:08:38.276708
+Area: DK1
+Response: 200
+Body: {"id":6,"dailyAverage":1372.0729166666666666666666667,"currentPrice":1490,"difference":117.9270833333333333333333333,"date":"2026-12-10T13:08:38.276708"}
+Waiting for joystick press...
+13:24:58 - Joystick pressed
+Request failed: HTTPSConnectionPool(host='sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net', port=443): Max retries exceeded with url: /api/Auth/login (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0xf51a3030>: Failed to resolve 'sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net' ([Errno -3] Temporary failure in name resolution)"))
+Waiting for joystick press...
+Waiting for joystick press...
+13:48:49 - Joystick pressed
+Date: 2026-12-10T13:48:49.062815
+Area: DK1
+Response: 200
+Body: {"id":7,"dailyAverage":1372.0729166666666666666666667,"currentPrice":1419,"difference":46.9270833333333333333333333,"date":"2026-12-10T13:48:49.062815"}

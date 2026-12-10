@@ -4,3 +4,36 @@ Failed to fetch or save prices: HTTPConnectionPool(host='localhost', port=5219):
 2026-12-09 11:37 - Failed to fetch or save prices: HTTPConnectionPool(host='localhost', port=5219): Max retries exceeded with url: /api/PowerPrice/DK2/2026-12-09 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xf627f310>: Failed to establish a new connection: [Errno 111] Connection refused'))
 2026-12-09 12:30 - Failed to fetch or save prices: HTTPConnectionPool(host='localhost', port=5219): Max retries exceeded with url: /api/PowerPrice/DK2/2026-12-09 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xf61bf310>: Failed to establish a new connection: [Errno 111] Connection refused'))
 2026-12-09 12:42 - Failed to fetch or save prices: HTTPConnectionPool(host='localhost', port=5219): Max retries exceeded with url: /api/PowerPrice/DK2/2026-12-09 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xf63ce310>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2026-12-09 13:00 - Failed to fetch or save prices: HTTPConnectionPool(host='localhost', port=5219): Read timed out. (read timeout=30)
+2026-12-09 13:05 - Failed to fetch or save prices: HTTPConnectionPool(host='localhost', port=5219): Read timed out. (read timeout=30)
+2026-12-09 13:10 - Failed to fetch or save prices: HTTPConnectionPool(host='localhost', port=5219): Read timed out. (read timeout=30)
+2026-12-09 13:15 - Failed to fetch or save prices: HTTPConnectionPool(host='localhost', port=5219): Read timed out. (read timeout=30)
+2026-12-09 13:20 - Failed to fetch or save prices: HTTPConnectionPool(host='localhost', port=5219): Max retries exceeded with url: /api/PowerPrice/DK2/2026-12-09 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xf641e310>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2026-12-09 13:25 - Saved 192 power prices
+2026-12-09 13:30 - Saved 192 power prices
+2026-12-09 13:35 - Saved 192 power prices
+2026-12-09 13:40 - Saved 192 power prices
+2026-12-09 13:45 - Saved 192 power prices
+2026-12-09 13:50 - Saved 192 power prices
+2026-12-09 13:55 - Saved 192 power prices
+2026-12-09 14:00 - Saved 192 power prices
+2026-12-09 14:10 - Failed to fetch or save prices: HTTPSConnectionPool(host='sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net', port=443): Max retries exceeded with url: /api/PowerPrice/DK2/2026-12-09 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0xf647f310>: Failed to resolve 'sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net' ([Errno -3] Temporary failure in name resolution)"))
+2026-12-10 11:20 - Saved 96 power prices
+2026-12-10 11:50 - Saved 96 power prices
+2026-12-10 11:57 - Failed to fetch or save prices: HTTPSConnectionPool(host='sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net', port=443): Max retries exceeded with url: /api/PowerPrice/DK2/2026-12-10 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0xf631f310>: Failed to resolve 'sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net' ([Errno -3] Temporary failure in name resolution)"))
+2026-12-10 12:33 - Saved 96 power prices
+2026-12-10 12:47 - Failed to fetch or save prices: HTTPSConnectionPool(host='sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net', port=443): Max retries exceeded with url: /api/PowerPrice/DK2/2026-12-10 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0xf66ef310>: Failed to resolve 'sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net' ([Errno -3] Temporary failure in name resolution)"))
+2026-12-10 12:54 - Failed to fetch or save prices: HTTPSConnectionPool(host='sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net', port=443): Max retries exceeded with url: /api/PowerPrice/DK2/2026-12-10 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0xf619f310>: Failed to resolve 'sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net' ([Errno -3] Temporary failure in name resolution)"))
+2026-12-10 13:00 - Saved 96 power prices
+2026-12-10 13:00 - Saved 96 power prices
+2026-12-10 13:05 - Saved 96 power prices for DK1
+2026-12-10 13:08 - Saved 192 power prices for DK1
+2026-12-10 13:10 - Saved 192 power prices for DK1
+2026-12-10 13:15 - Saved 192 power prices for DK1
+Error: HTTPSConnectionPool(host='sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net', port=443): Max retries exceeded with url: /api/Auth/login (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0xf678f310>: Failed to resolve 'sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net' ([Errno -3] Temporary failure in name resolution)"))
+Error: HTTPSConnectionPool(host='sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net', port=443): Max retries exceeded with url: /api/Auth/login (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0xf61203c8>: Failed to resolve 'sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net' ([Errno -3] Temporary failure in name resolution)"))
+Error: HTTPSConnectionPool(host='sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net', port=443): Max retries exceeded with url: /api/Auth/login (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0xf666f3c8>: Failed to resolve 'sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net' ([Errno -3] Temporary failure in name resolution)"))
+Error: HTTPSConnectionPool(host='sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net', port=443): Max retries exceeded with url: /api/Auth/login (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0xf693f3c8>: Failed to resolve 'sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net' ([Errno -3] Temporary failure in name resolution)"))
+Error: HTTPSConnectionPool(host='sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net', port=443): Max retries exceeded with url: /api/Auth/login (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0xf67903c8>: Failed to resolve 'sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net' ([Errno -3] Temporary failure in name resolution)"))Error: HTTPSConnectionPool(host='sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net', port=443): Max retries exceeded with url: /api/Auth/login (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0xf64ef3c8>: Failed to resolve 'sem3examapi-epe2azbde0gydud3.norwayeast-01.azurewebsites.net' ([Errno -3] Temporary failure in name resolution)"))
+
+2026-12-10 13:46 - Saved 192 power prices for DK1

@@ -11,3 +11,43 @@ Error: [Errno 2] No such file or directory: '/home/raspberry/prices.json'
 2026-12-09 12:30 - 1.822 DKK/kWh
 2026-12-09 12:42 - 1.822 DKK/kWh
 2026-12-09 12:45 - 1.812 DKK/kWh
+2026-12-09 13:00 - 1.809 DKK/kWh
+2026-12-09 13:15 - 1.792 DKK/kWh
+2026-12-09 13:30 - 1.788 DKK/kWh
+2026-12-09 13:45 - 1.773 DKK/kWh
+2026-12-09 14:00 - 1.737 DKK/kWh
+2026-12-09 14:10 - 1.737 DKK/kWh
+2026-12-09 14:15 - 1.766 DKK/kWh
+2026-12-10 11:00 - 1.598 DKK/kWh
+2026-12-10 11:15 - 1.605 DKK/kWh
+2026-12-10 11:20 - 1.605 DKK/kWh
+2026-12-10 11:30 - 1.635 DKK/kWh
+2026-12-10 11:45 - 1.613 DKK/kWh
+2026-12-10 11:50 - 1.613 DKK/kWh
+2026-12-10 11:57 - 1.613 DKK/kWh
+2026-12-10 12:00 - 1.623 DKK/kWh
+2026-12-10 12:33 - 1.560 DKK/kWh
+2026-12-10 12:45 - 1.546 DKK/kWh
+2026-12-10 12:47 - 1.546 DKK/kWh
+2026-12-10 13:00 - 1.590 DKK/kWh
+2026-12-10 13:00 - 1.590 DKK/kWh
+2026-12-10 13:08
+Area: DK1
+Good price: 1.6 DKK/kWh
+Expensive price: 4.45 DKK/kWh
+Current price: 1.490 DKK/kWh
+2026-12-10 13:15
+Area: DK1
+Good price: 1.15 DKK/kWh
+Expensive price: 4.45 DKK/kWh
+Current price: 1.466 DKK/kWh
+Traceback (most recent call last):
+  File "/home/raspberry/power_monitor/power_price.py", line 38, in <module>
+    area = data["priceArea"]
+           ~~~~^^^^^^^^^^^^^
+TypeError: list indices must be integers or slices, not str
+2026-12-10 13:46
+Area: DK1
+Good price: 0 DKK/kWh
+Expensive price: 4.45 DKK/kWh
+Current price: 1.419 DKK/kWh

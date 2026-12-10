@@ -7,9 +7,6 @@ import time
 # Constants
 JSON_FILE = Path(__file__).parent / "prices.json"
 
-LOW_PRICE = 1.25
-HIGH_PRICE = 1.80
-
 GREEN = (0, 255, 0)
 YELLOW = (255, 255, 0)
 RED = (255, 0, 0)
@@ -36,12 +33,18 @@ try:
     quarter = now.replace(minute=minute, second=0, microsecond=0)
 
     with open(JSON_FILE, "r") as file:
-        prices = json.load(file)
+        data = json.load(file)
+
+    area = data["priceArea"]
+    low_price = data["priceThresholds"]["goodPrice"]
+    high_price = data["priceThresholds"]["expensivePrice"]
+    prices = data["prices"]
 
     quarter_prices = [
         p["dayAheadPriceDKK"] / 1000
         for p in prices
         if p["timeDK"][:16] == quarter.strftime("%Y-%m-%dT%H:%M")
+        and p["priceArea"] == area
     ]
 
     if len(quarter_prices) != 1:
@@ -49,16 +52,20 @@ try:
 
     price = quarter_prices[0]
 
-    if price < LOW_PRICE:
+    if price < low_price:
         color = GREEN
-    elif price < HIGH_PRICE:
+    elif price < high_price:
         color = YELLOW
     else:
         color = RED
 
     blink_color(color)
 
-    print(f"{now:%Y-%m-%d %H:%M} - {price:.3f} DKK/kWh")
+    print(f"{now:%Y-%m-%d %H:%M}")
+    print(f"Area: {area}")
+    print(f"Good price: {low_price} DKK/kWh")
+    print(f"Expensive price: {high_price} DKK/kWh")
+    print(f"Current price: {price:.3f} DKK/kWh")
 
 except (OSError, ValueError, KeyError) as error:
     sense.clear()
