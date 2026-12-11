@@ -10,6 +10,8 @@ prices.json
 
 # Temporary files
 *.tmp
+*.swp
+*.swo
 
 # Lock files
 *.lock
